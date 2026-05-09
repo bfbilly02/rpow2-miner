@@ -1,6 +1,6 @@
 # RPOW2 Single-Wallet Miner
 
-Auto-mining bot for [RPOW2](https://rich.live) using headless browser (Puppeteer/Selenium).
+Auto-mining bot for [RPOW2](https://rpow2.com) using headless browser (Puppeteer/Selenium).
 
 ## Requirements
 
@@ -29,10 +29,10 @@ python rpow_bot_single.py
 
 ## Getting Your Session Cookie
 
-1. Open [rich.live](https://rich.live) in Chrome/Chromium
-2. Login with your wallet
-3. Press F12 → Application → Cookies → rich.live
-4. Copy the `session` or `authorization_token` value
+1. Open [rpow2.com](https://rpow2.com) in Chrome (logged in)
+2. Press **F12** → **Application** → **Cookies** → **rpow2.com**
+3. Find **`rpow_session`** → copy the Value column
+4. Paste when prompted
 
 ## Project Structure
 
